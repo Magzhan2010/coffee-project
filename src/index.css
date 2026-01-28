@@ -1,0 +1,22 @@
+/* index.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Clicker+Script&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+
+@theme {
+  --font-cliker: "Clicker Script", cursive;
+  --font-player: "Playfair", serif;
+  --font-mons: "Montserrat", sans-serif;
+  --image-coffee: url(/coffee_image.jpg);
+   @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-30px); }
+  }
+
+  /* 2. Создаем переменную для анимации */
+  --animate-float: float 3s ease-in-out infinite;
+}
+
