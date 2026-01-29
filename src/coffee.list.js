@@ -63,11 +63,31 @@ export const FOOTERNAV = [
 	{
 		id: 1,
 		title: "About",
-		items: ["Menu", "Features", "News & Blogs", "Help & Supports"],
+		item: {
+			first: "Menu",
+			second: "Features",
+			third: "News & Blogs",
+			forth: "Help & Supports",
+		},
 	},
 	{
 		id: 2,
 		title: "Company",
-		items: ["How we work", "Terms of service", "Pricing", "FAQ"],
+		item: {
+			first: "How we work",
+			second: "Terms of service",
+			third: "Pricing",
+			forth: "FAQ",
+		},
 	},
+	{
+		id: 3,
+		title: "Contact Us",
+		item: {
+			first: "Bangalore-560016",
+			second: "+1 202-918-2132",
+			third: "beanscene@mail.com",
+			forth: "www.beanscene.com",
+		},
+	}
 ]
